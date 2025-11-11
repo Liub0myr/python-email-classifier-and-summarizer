@@ -1,0 +1,57 @@
+[
+  {
+    "id": 1,
+    "subject": "Following Up: Action Items from Our Meeting",
+    "body": "Dear Team,\n\nThank you for the productive meeting today. I wanted to summarize the key action items we agreed upon:\n\n1. Sarah: Finalize the Q4 marketing budget by EOD Friday.\n2. David: Complete the technical specs for the 'Phoenix' project.\n3. All: Review the competitor analysis document before our next sync.\n\nPlease let me know if I missed anything. \n\nBest regards,\nEmily Chen"
+  },
+  {
+    "id": 2,
+    "subject": "Your Order [Order #112-987654] Has Shipped!",
+    "body": "Hi Robert Smith,\n\nGreat news! Your order is on its way. You can track your package using the tracking number below:\n\nTracking Number: [Tracking-ID]\nCarrier: [Shipping Carrier]\nEstimated Delivery: [Date]\n\nWe hope you enjoy your purchase! \n\nThanks,\nThe NexusTech Team"
+  },
+  {
+    "id": 3,
+    "subject": "Request for Letter of Recommendation - Jessica Alba",
+    "body": "Dear Professor Miller,\n\nI hope this email finds you well. I am writing to respectfully request if you would be willing to write a strong letter of recommendation for my application to the [Graduate Program Name] at [University Name].\n\nI was a student in your [Class Name] course during [Semester/Year], where I [mention a specific achievement or project]. I have attached my resume and a draft of my personal statement for your reference. The application deadline is [Deadline Date].\n\nThank you for your time and consideration.\n\nSincerely,\nJessica Alba"
+  },
+  {
+    "id": 4,
+    "subject": "You're Invited! Alex's Surprise Birthday Party!",
+    "body": "Hey everyone,\n\nShhh, it's a surprise! We're throwing a birthday party for Alex, and you're invited!\n\nWhen: Saturday, [Date] at 7:00 PM\nWhere: [Location/Address]\nTheme: [Optional Theme]\n\nPlease RSVP by [RSVP Date] so we can get a headcount. Don't forget to keep it a secret!\n\nHope to see you there,\nMichael Brown"
+  },
+  {
+    "id": 5,
+    "subject": " \n  \n ",
+    "body": "  \n\n  \n\n  "
+  },
+  {
+    "id": 6,
+    "subject": "Security Alert: New Sign-In to Your Account",
+    "body": "Hi user_9345,\n\nWe detected a new sign-in to your SecureLink account from a device we didn't recognize.\n\nDetails:\nTime: [Date/Time]\nDevice: [Device Type, e.g., Windows PC]\nLocation: [City, Country] (Approximate)\n\nIf this was you, you can safely ignore this email. If this wasn't you, please reset your password immediately and review your account activity.\n\nStay safe,\nThe SecureLink Security Team"
+  },
+  {
+    "id": 7,
+    "subject": "Запит щодо стану заявки №45-A89",
+    "body": "Доброго дня, шановна підтримко!\n\nЯ звертаюся щодо моєї заявки (номер №45-A89) стосовно [короткий опис проблеми], яку я подав [Дата подачі].\n\nЧи не могли б ви, будь ласка, надати мені оновлену інформацію про поточний статус розгляду мого питання? Буду вдячний за будь-яку інформацію.\n\nЗ повагою,\nІван Ковальчук\n(097) 123-45-67"
+  },
+  {
+    "id": 8,
+    "subject": "Confirmación de reserva - Grand Hotel Sol - Ref: 98765B",
+    "body": "Estimado/a Sofia Rodriguez,\n\n¡Gracias por elegir Grand Hotel Sol! Nos complace confirmar su reserva para las siguientes fechas:\n\nFecha de llegada: [Check-in Date]\nFecha de salida: [Check-out Date]\nTipo de habitación: [Room Type]\n\nAdjuntamos la política de cancelación. Si tiene alguna pregunta o necesita asistencia adicional, no dude en contactarnos.\n\nEsperamos darle la bienvenida pronto.\n\nAtentamente,\nEl equipo de Grand Hotel Sol"
+  },
+  {
+    "id": 9,
+    "subject": "Bewerbung als Softwareentwickler (Ref: J-451) - Max Schmidt",
+    "body": "Sehr geehrte Damen und Herren,\n\nmit großem Interesse habe ich Ihre Stellenausschreibung für die Position als Softwareentwickler auf [Website, wo Sie es gesehen haben] gelesen und bewerbe mich hiermit.\n\nMeine Fähigkeiten im [spezifische Fähigkeit 1] und [spezifische Fähigkeit 2] sowie meine [Anzahl] Jahre Erfahrung in der Branche passen gut zu den Anforderungen Ihrer Position.\n\nAnbei finden Sie meinen Lebenslauf und meine Zeugnisse. Ich freue mich auf die Gelegenheit, meine Qualifikationen in einem persönlichen Gespräch zu erörtern.\n\nMit freundlichen Grüßen,\nMax Schmidt"
+  },
+  {
+    "id": 10,
+    "subject": "On se voit la semaine prochaine?",
+    "body": "Salut Pierre,\n\nComment vas-tu? Ça fait longtemps!\n\nJe pensais à toi et je me demandais si tu serais disponible pour prendre un café ou déjeuner un jour la semaine prochaine. Je suis assez flexible mercredi ou jeudi.\n\nDis-moi ce que tu en penses!\n\nBises,\nChloé Dubois"
+  },
+  {
+    "id": 11,
+    "subject": "Prośba o anulowanie zamówienia nr 100-54321",
+    "body": "Dzień dobry,\n\nZwracam się z uprzejmą prośbą o anulowanie mojego zamówienia numer 100-54321, złożonego dnia [Data zamówienia].\n\nPowodem anulowania jest [np. przypadkowe podwójne zamówienie / zmiana decyzji].\n\nProszę o potwierdzenie anulowania oraz informację na temat zwrotu środków.\n\nZ poważaniem,\nAnna Nowak"
+  }
+]

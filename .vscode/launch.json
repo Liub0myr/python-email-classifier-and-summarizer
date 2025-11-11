@@ -1,0 +1,58 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Python Debugger: app.run (classify sample)",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "app.run",
+            "console": "integratedTerminal",
+            "cwd": "${workspaceFolder}",
+            "args": [
+            "--input", "${workspaceFolder}/sample/emails.json",
+            "--mode", "classify",
+            "--log-level", "INFO"
+            ],
+            "env": {
+                // "MODEL": "azure/gpt-5-nano",
+                // "API_BASE": "https://liub0-mhtxt9h0-eastus2.cognitiveservices.azure.com/openai/deployments/gpt-5-nano/chat/completions?api-version=2025-01-01-preview",
+                // "API_KEY": "VGhpcyBpcyBkZWZpbml0ZWx5IHRoZSBjb3JyZWN0IEFQSV9LRVkgZm9yIG15IEF6dXJlIG1vZGVsIDop",
+
+                // "MODEL": "gemini/gemini-2.5-flash",
+                // "API_KEY": "WW91ciBhZCBjb3VsZCBiZSBoZXJlIDop"
+
+                // "MODEL": "ollama/gemma3n:e4b-it-q8_0",
+                // "API_BASE": "http://localhost:11434",
+                // "MODEL_CONTEXT_WINDOW": "200"
+            }
+        },
+        {
+            "name": "Python Debugger: app.run (summarize sample)",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "app.run",
+            "console": "integratedTerminal",
+            "cwd": "${workspaceFolder}",
+            "args": [
+            "--input", "${workspaceFolder}/sample/emails.json",
+            "--mode", "summarize",
+            "--log-level", "INFO",
+            ],
+            "env": {
+                // "MODEL": "azure/gpt-5-nano",
+                // "API_BASE": "https://liub0-mhtxt9h0-eastus2.cognitiveservices.azure.com/openai/deployments/gpt-5-nano/chat/completions",
+                // "API_KEY": "VGhpcyBpcyBkZWZpbml0ZWx5IHRoZSBjb3JyZWN0IEFQSV9LRVkgZm9yIG15IEF6dXJlIG1vZGVsIDop",
+
+                // "MODEL": "ollama/gemma3n:e4b-it-q8_0",
+                // "API_BASE": "http://localhost:11434",
+                // "MODEL_CONTEXT_WINDOW": "200"
+
+                // "MODEL": "gemini/gemini-2.5-flash",
+                // "API_KEY": "WW91ciBhZCBjb3VsZCBiZSBoZXJlIDop"
+            }
+        }
+    ]
+}
