@@ -522,28 +522,28 @@ def _parse_classification_response(msg_id: int, response) -> Dict:
         response: LLM API response
         
     Returns:
-        Result dictionary with categories
+        Result dictionary with topics
     """
-    categories = []
+    topics = []
     content = response.choices[0].message.content
     
-    for category in content.split(";"):
-        category = category.strip()
+    for topic in content.split(";"):
+        topic = topic.strip()
         
         # if empty or already added, skip
-        if not category or category in categories:
+        if not topic or topic in topics:
             continue
         
-        if category not in CLASSIFY_TOPICS:
+        if topic not in CLASSIFY_TOPICS:
             logger.warning(
-                "Email %s: Unknown category '%s' from model, skipping",
-                msg_id, category
+                "Email %s: Unknown topic '%s' from model, skipping",
+                msg_id, topic
             )
             continue
         
-        categories.append(category)
+        topics.append(topic)
     
-    return {"id": msg_id, "categories": categories}
+    return {"id": msg_id, "topics": topics}
 
 
 def _count_message_tokens(model: str, messages: List[Dict[str, str]]) -> int:
